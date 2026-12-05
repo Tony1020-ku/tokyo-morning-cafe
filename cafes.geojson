@@ -1,0 +1,176 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.669197,
+     35.644535
+    ]
+   },
+   "properties": {
+    "no": 1,
+    "name": "Cafe Mame-Hico",
+    "area": "三軒茶屋本店",
+    "feature": "古董家具、步調慢，食べログ咖啡百名店",
+    "recommend": "起司培根吐司、淺焙咖啡配紅豆",
+    "price": "吐司約500円",
+    "hours": "9:00–21:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6265584,
+     35.6133727
+    ]
+   },
+   "properties": {
+    "no": 2,
+    "name": "Green House by Mercer Brunch",
+    "area": "二子玉川・玉川高島屋SC南館7F",
+    "feature": "屋頂大露台，聖塔莫尼卡風",
+    "recommend": "布里歐法式吐司",
+    "price": "約2,000–3,000円",
+    "hours": "平日11:00起，週末10:00起"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7050536,
+     35.6664126
+    ]
+   },
+   "properties": {
+    "no": 3,
+    "name": "The Little BAKERY Tokyo",
+    "area": "原宿・神宮前",
+    "feature": "復古少女風麵包店，有純素選擇",
+    "recommend": "紅豆奶油球、肉桂捲",
+    "price": "紅豆奶油球486円",
+    "hours": "9:00–21:00（週四休）"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7392608,
+     35.6287723
+    ]
+   },
+   "properties": {
+    "no": 4,
+    "name": "Bar Marche Kodama",
+    "area": "品川站內・エキュート品川1F",
+    "feature": "火腿香腸廠直營",
+    "recommend": "生火腿吃到飽早餐自助吧",
+    "price": "約1,000円",
+    "hours": "早餐8:00–10:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7674076,
+     35.6822249
+    ]
+   },
+   "properties": {
+    "no": 5,
+    "name": "DEPOT",
+    "area": "東京站・グランスタ東京B1",
+    "feature": "全吧台座位，懷舊喫茶風",
+    "recommend": "紅豆奶油吐司、懷舊微苦布丁",
+    "price": "吐司組700円、布丁600円",
+    "hours": "7:00–22:30（週日到21:30）"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6668731,
+     35.6065095
+    ]
+   },
+   "properties": {
+    "no": 6,
+    "name": "DUMBO Doughnuts and Coffee",
+    "area": "自由が丘・トレインチ1F",
+    "feature": "現炸紐約風甜甜圈，外酥內Q",
+    "recommend": "覆盆子（Framboise）",
+    "price": "每個約450–480円",
+    "hours": "8:00–21:00（甜甜圈9:00起）"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7134167,
+     35.634171
+    ]
+   },
+   "properties": {
+    "no": 7,
+    "name": "mugi bagel",
+    "area": "目黑站前",
+    "feature": "Q彈「むぎゅもち」貝果，20種以上",
+    "recommend": "BLT、明太子馬鈴薯泥",
+    "price": "約270–400円",
+    "hours": "約9:00–20:00（賣完即止）"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6686878,
+     35.6079747
+    ]
+   },
+   "properties": {
+    "no": 8,
+    "name": "Bread&Coffee IKEDAYAMA",
+    "area": "自由が丘MUSE SQUARE 1F",
+    "feature": "全店內自製麵包，40種以上",
+    "recommend": "招牌吐司、哈密瓜麵包",
+    "price": "吐司486円、哈密瓜麵包270円",
+    "hours": "8:00–20:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7732763,
+     35.6871602
+    ]
+   },
+   "properties": {
+    "no": 9,
+    "name": "Caffè di FESTA",
+    "area": "日本橋・三井タワー1F",
+    "feature": "千疋屋經營的平價咖啡館",
+    "recommend": "肉桂吐司、水果三明治",
+    "price": "肉桂吐司含飲料約730円",
+    "hours": "10:00–18:00"
+   }
+  }
+ ]
+}

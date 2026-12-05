@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tokyo Morning Cafe 地圖</title>
+<meta property="og:title" content="Tokyo Morning Cafe 地圖">
+<meta property="og:description" content="東京早餐咖啡店清單・點圖釘看推薦、價錢與營業時間">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+html,body{margin:0;height:100%;font:15px/1.5 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+#map{position:fixed;inset:0}
+.bar{position:fixed;z-index:1000;top:calc(env(safe-area-inset-top) + 10px);left:10px;right:10px;background:#3b2417;color:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 2px 10px #0004}
+.bar b{color:#ffb15c}
+.num{background:#ef7d1a;color:#fff;border:3px solid #fff;border-radius:50%;width:30px!important;height:30px!important;display:grid;place-items:center;font-weight:800;box-shadow:0 1px 6px #0006}
+.pop h3{margin:0 0 4px;font-size:16px}.pop .a{color:#777;margin-bottom:6px}
+.pop dl{display:grid;grid-template-columns:2.6em 1fr;gap:2px 6px;margin:0}.pop dt{color:#888}.pop dd{margin:0}
+.pop .btn{display:flex;gap:6px;margin-top:10px}.pop .btn a{flex:1;text-align:center;padding:8px;border-radius:8px;text-decoration:none;font-weight:700;border:1.5px solid #3b2417;color:#3b2417}
+.pop .btn a.ap{background:#3b2417;color:#fff}
+</style>
+</head>
+<body>
+<div class="bar"><b>Tokyo Morning Cafe</b>・點號碼看店家資訊</div>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map=L.map('map',{zoomControl:false}).setView([35.65,139.71],12);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('cafes.geojson').then(r=>r.json()).then(d=>{
+  const pts=[];
+  d.features.forEach(f=>{
+    const p=f.properties,[lng,lat]=f.geometry.coordinates;pts.push([lat,lng]);
+    const ap=`https://maps.apple.com/?q=${encodeURIComponent(p.name)}&ll=${lat},${lng}`;
+    const gm=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name)}&query_place_id=&center=${lat},${lng}`;
+    const gq=`https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+    L.marker([lat,lng],{icon:L.divIcon({className:'num',html:esc(p.no),iconSize:[30,30]})}).addTo(map)
+     .bindPopup(`<div class="pop"><h3>${esc(p.no)}. ${esc(p.name)}</h3><div class="a">${esc(p.area)}</div><dl><dt>特色</dt><dd>${esc(p.feature)}</dd><dt>推薦</dt><dd>${esc(p.recommend)}</dd><dt>價錢</dt><dd>${esc(p.price)}</dd><dt>營業</dt><dd>${esc(p.hours)}</dd></dl><div class="btn"><a class="ap" href="${ap}">Apple 地圖</a><a href="${gq}">Google 地圖</a></div></div>`);
+  });
+  map.fitBounds(pts,{padding:[50,50]});
+});
+</script>
+</body>
+</html>
