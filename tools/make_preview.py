@@ -24,11 +24,11 @@ try:
     nf = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 17)
 except Exception:
     nf = font
-left = {5, 9, 6, 1}  # 靠右側太擠的店，名稱放左邊
+left = {5, 9, 6, 1, 2}  # 靠右側太擠的店，名稱放左邊
 for lng, lat, no, name in pts:
     x, y = m._x_to_px(_lon_to_x(lng, m.zoom)), m._y_to_px(_lat_to_y(lat, m.zoom))
     d.text((x, y), str(no), fill="white", font=font, anchor="mm")
-    dy = {9: -10, 5: 10, 8: -10, 6: 12}.get(no, 0)
+    dy = {9: -10, 5: 10, 8: -12, 6: 14, 2: -8}.get(no, 0)
     tx, anc = (x - 22, "rm") if no in left else (x + 22, "lm")
     box = d.textbbox((tx, y + dy), name, font=nf, anchor=anc)
     d.rounded_rectangle([box[0] - 5, box[1] - 3, box[2] + 5, box[3] + 3], 5, fill="white")
