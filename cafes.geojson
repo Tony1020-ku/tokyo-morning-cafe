@@ -17,7 +17,8 @@
     "feature": "古董家具、步調慢，食べログ咖啡百名店",
     "recommend": "起司培根吐司、淺焙咖啡配紅豆",
     "price": "吐司約500円",
-    "hours": "9:00–21:00"
+    "hours": "9:00–21:00",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -36,7 +37,8 @@
     "feature": "屋頂大露台，聖塔莫尼卡風",
     "recommend": "布里歐法式吐司",
     "price": "約2,000–3,000円",
-    "hours": "平日11:00起，週末10:00起"
+    "hours": "平日11:00起，週末10:00起",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -55,7 +57,8 @@
     "feature": "復古少女風麵包店，有純素選擇",
     "recommend": "紅豆奶油球、肉桂捲",
     "price": "紅豆奶油球486円",
-    "hours": "9:00–21:00（週四休）"
+    "hours": "9:00–21:00（週四休）",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -74,7 +77,8 @@
     "feature": "火腿香腸廠直營",
     "recommend": "生火腿吃到飽早餐自助吧",
     "price": "約1,000円",
-    "hours": "早餐8:00–10:00"
+    "hours": "早餐8:00–10:00",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -93,7 +97,8 @@
     "feature": "全吧台座位，懷舊喫茶風",
     "recommend": "紅豆奶油吐司、懷舊微苦布丁",
     "price": "吐司組700円、布丁600円",
-    "hours": "7:00–22:30（週日到21:30）"
+    "hours": "7:00–22:30（週日到21:30）",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -112,7 +117,8 @@
     "feature": "現炸紐約風甜甜圈，外酥內Q",
     "recommend": "覆盆子（Framboise）",
     "price": "每個約450–480円",
-    "hours": "8:00–21:00（甜甜圈9:00起）"
+    "hours": "8:00–21:00（甜甜圈9:00起）",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -131,7 +137,8 @@
     "feature": "Q彈「むぎゅもち」貝果，20種以上",
     "recommend": "BLT、明太子馬鈴薯泥",
     "price": "約270–400円",
-    "hours": "約9:00–20:00（賣完即止）"
+    "hours": "約9:00–20:00（賣完即止）",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -150,7 +157,8 @@
     "feature": "全店內自製麵包，40種以上",
     "recommend": "招牌吐司、哈密瓜麵包",
     "price": "吐司486円、哈密瓜麵包270円",
-    "hours": "8:00–20:00"
+    "hours": "8:00–20:00",
+    "category": "早餐・咖啡"
    }
   },
   {
@@ -169,7 +177,528 @@
     "feature": "千疋屋經營的平價咖啡館",
     "recommend": "肉桂吐司、水果三明治",
     "price": "肉桂吐司含飲料約730円",
-    "hours": "10:00–18:00"
+    "hours": "10:00–18:00",
+    "category": "早餐・咖啡"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6893825,
+     35.6444109
+    ]
+   },
+   "properties": {
+    "no": 10,
+    "name": "The Condition Green",
+    "area": "目黑・上目黑",
+    "feature": "苦艾酒與藥草利口酒專門的雞尾酒吧",
+    "recommend": "苦艾酒調酒",
+    "price": "約2,000–6,000円",
+    "hours": "週一至四17:00–24:00，週五六到2:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7207685,
+     35.6503846
+    ]
+   },
+   "properties": {
+    "no": 11,
+    "name": "DBL",
+    "area": "廣尾・HHB大樓5F",
+    "feature": "安靜成熟的雞尾酒吧，世界烈酒收藏",
+    "recommend": "Down by the Bayou",
+    "price": "約4,000–5,000円",
+    "hours": "18:30–2:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7672446,
+     35.672926
+    ]
+   },
+   "properties": {
+    "no": 12,
+    "name": "Bvlgari Bar Ginza",
+    "area": "銀座・寶格麗大樓10F",
+    "feature": "高樓露台、現場音樂，義式風格調酒",
+    "recommend": "招牌調酒",
+    "price": "高價位",
+    "hours": "日一至三17:00–23:00，週四至六到1:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7674904,
+     35.6726425
+    ]
+   },
+   "properties": {
+    "no": 13,
+    "name": "Punch Room Tokyo",
+    "area": "銀座・東京EDITION銀座",
+    "feature": "EDITION飯店招牌酒吧，19世紀倫敦俱樂部風，Asia's 50 Best Bars第36名",
+    "recommend": "Punch 潘趣酒",
+    "price": "高價位",
+    "hours": "週二至四18:00–24:00，週五六到2:00（週日一休）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7073496,
+     35.6455592
+    ]
+   },
+   "properties": {
+    "no": 14,
+    "name": "Janai Coffee",
+    "area": "惠比壽南・B1",
+    "feature": "要解謎才進得去的隱藏咖啡酒吧",
+    "recommend": "Espresso Martini、咖啡檸檬沙瓦",
+    "price": "約2,000–6,000円",
+    "hours": "18:00–24:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7084749,
+     35.6480765
+    ]
+   },
+   "properties": {
+    "no": 15,
+    "name": "Bar Tram",
+    "area": "惠比壽西",
+    "feature": "2003年開業的苦艾酒老店",
+    "recommend": "Absinthe Elderflower Tonic",
+    "price": "約1,000–2,000円",
+    "hours": "週一二19:00起，其他日13:00起，至2:00–3:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.708014,
+     35.648797
+    ]
+   },
+   "properties": {
+    "no": 16,
+    "name": "Bar Triad",
+    "area": "惠比壽西・4F",
+    "feature": "復古車站風雞尾酒吧，專屬電梯上樓",
+    "recommend": "咖啡馬丁尼、金桔蘭姆沙瓦",
+    "price": "約2,000–6,000円",
+    "hours": "19:00–2:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7098028,
+     35.6485517
+    ]
+   },
+   "properties": {
+    "no": 17,
+    "name": "Bar Unknown",
+    "area": "惠比壽・Lions Plaza",
+    "feature": "小而溫馨的精釀雞尾酒吧",
+    "recommend": "調酒搭餐點",
+    "price": "約2,000–4,000円",
+    "hours": "週一至六18:00–24:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7076816,
+     35.6475633
+    ]
+   },
+   "properties": {
+    "no": 18,
+    "name": "Kyukaku",
+    "area": "惠比壽西・302",
+    "feature": "香氛實驗室概念的隱藏酒吧，密碼看IG限動",
+    "recommend": "香氣層疊調酒",
+    "price": "約3,000–4,000円",
+    "hours": "週二至六18:00–1:00，週日到24:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7073511,
+     35.6473325
+    ]
+   },
+   "properties": {
+    "no": 19,
+    "name": "A10",
+    "area": "惠比壽西・B1",
+    "feature": "地下黑膠唱片酒吧，南雲主于三監製調酒",
+    "recommend": "山椒琴湯尼、Olive Highball",
+    "price": "約3,000–8,000円",
+    "hours": "19:00–3:00（需訂位）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7086476,
+     35.6464878
+    ]
+   },
+   "properties": {
+    "no": 20,
+    "name": "Bar Banten",
+    "area": "惠比壽南・5F",
+    "feature": "和風木作＋真空管音響的唱片酒吧",
+    "recommend": "日本素材調酒、清酒",
+    "price": "中價位",
+    "hours": "19:00–3:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7834993,
+     35.6880133
+    ]
+   },
+   "properties": {
+    "no": 21,
+    "name": "Bar Renri",
+    "area": "日本橋富澤町",
+    "feature": "明治和洋折衷風，以各縣市為靈感的調酒",
+    "recommend": "地方特色調酒、無酒精調酒",
+    "price": "約3,000–7,000円",
+    "hours": "16:00–24:00（週二休）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.764489,
+     35.6844966
+    ]
+   },
+   "properties": {
+    "no": 22,
+    "name": "SG Tavern",
+    "area": "丸之內・永樂大樓1F",
+    "feature": "SG Group的餐酒館，以薩摩藩留學生為主題",
+    "recommend": "自家燒酎Highball",
+    "price": "中價位",
+    "hours": "週一至六17:00–1:00，週日到23:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.773086,
+     35.686905
+    ]
+   },
+   "properties": {
+    "no": 23,
+    "name": "Mandarin Bar",
+    "area": "日本橋・東京文華東方酒店",
+    "feature": "飯店高樓酒吧，現場爵士鋼琴",
+    "recommend": "Mandarin Mojito、馬丁尼",
+    "price": "高價位",
+    "hours": "15:00–24:00（週五六到1:00）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7730333,
+     35.6869744
+    ]
+   },
+   "properties": {
+    "no": 24,
+    "name": "The Pizza Bar on 38th",
+    "area": "日本橋・東京文華東方38F",
+    "feature": "8席大理石吧台的Omakase披薩",
+    "recommend": "松露披薩、Bufala",
+    "price": "10,000円以上",
+    "hours": "11:30–15:00、17:30–22:00（需訂位）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7096153,
+     35.68876
+    ]
+   },
+   "properties": {
+    "no": 25,
+    "name": "A Bar Sleeping Tales",
+    "area": "新宿二丁目・B1",
+    "feature": "14世紀森林獵人小屋風的地下酒吧",
+    "recommend": "Wasabi、Old Fashioned",
+    "price": "約2,000–7,000円",
+    "hours": "18:00–2:00（週五六到3:00）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6966516,
+     35.6894804
+    ]
+   },
+   "properties": {
+    "no": 26,
+    "name": "Bar B&F",
+    "area": "西新宿・2F",
+    "feature": "日本首家水果白蘭地專門酒吧",
+    "recommend": "洋梨白蘭地Negroni",
+    "price": "約3,000–7,000円",
+    "hours": "週一至六17:00–3:00，週日到1:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6872888,
+     35.691801
+    ]
+   },
+   "properties": {
+    "no": 27,
+    "name": "The Raining Circus",
+    "area": "西新宿・B1",
+    "feature": "隱藏地下雞尾酒吧，季節水果調酒",
+    "recommend": "季節水果調酒、原創調酒",
+    "price": "約2,000–6,000円",
+    "hours": "18:00–4:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6968212,
+     35.6970014
+    ]
+   },
+   "properties": {
+    "no": 28,
+    "name": "Bar Crossing",
+    "area": "西新宿・Espoir Fuji 2F/3F",
+    "feature": "兩層樓不同主題，2024日本調酒大賽冠軍調酒師",
+    "recommend": "皮斯可（Pisco）客製調酒",
+    "price": "約4,000円",
+    "hours": "晚間營業，建議訂位",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7062391,
+     35.7147975
+    ]
+   },
+   "properties": {
+    "no": 29,
+    "name": "The Hisaka",
+    "area": "高田・池袋附近",
+    "feature": "200種以上精釀琴酒，暗門後有座位區",
+    "recommend": "Gin&Tonic、苦艾酒拉茶",
+    "price": "約3,000–4,000円",
+    "hours": "週一19:00–24:00，週二至日16:00–1:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7906449,
+     35.7046805
+    ]
+   },
+   "properties": {
+    "no": 30,
+    "name": "Stage by Ethical Spirits",
+    "area": "藏前・東京Riverside蒸餾所2F",
+    "feature": "世界首座再生型蒸餾所附設琴酒吧",
+    "recommend": "梅子馬丁尼Highball",
+    "price": "約4,000–5,000円",
+    "hours": "週二至六18:00–23:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.705996,
+     35.730748
+    ]
+   },
+   "properties": {
+    "no": 31,
+    "name": "Colorsol Qualia",
+    "area": "西池袋・2F",
+    "feature": "得獎花式調酒秀＋小酒館料理",
+    "recommend": "電影主題調酒",
+    "price": "約5,000–6,000円",
+    "hours": "週一至六17:00–3:00，週日到24:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7355668,
+     35.7041678
+    ]
+   },
+   "properties": {
+    "no": 32,
+    "name": "Eden Cellar",
+    "area": "神樂坂",
+    "feature": "安靜成熟的葡萄酒雞尾酒吧",
+    "recommend": "粉紅原創調酒",
+    "price": "約3,000–7,000円",
+    "hours": "15:00–24:00（週四休）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7408435,
+     35.7020297
+    ]
+   },
+   "properties": {
+    "no": 33,
+    "name": "Mizunara in Tokyo",
+    "area": "神樂坂",
+    "feature": "香港Mizunara: The Library的東京姊妹店",
+    "recommend": "日威、燒酎調酒",
+    "price": "約3,000–9,000円",
+    "hours": "15:00–24:00",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.734254,
+     35.656426
+    ]
+   },
+   "properties": {
+    "no": 34,
+    "name": "El Fujiyama",
+    "area": "麻布十番・2F",
+    "feature": "10席龍舌蘭／梅斯卡爾專門酒吧，不加精製糖",
+    "recommend": "Cascahuin Margarita、Mezcal Yuzu Negroni",
+    "price": "約3,000–4,000円",
+    "hours": "19:00–24:00（週三到23:00，週日休）",
+    "category": "酒吧"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7149483,
+     35.5640064
+    ]
+   },
+   "properties": {
+    "no": 35,
+    "name": "Bar Wakabayashi",
+    "area": "西蒲田・3F",
+    "feature": "約220種龍舌蘭與梅斯卡爾",
+    "recommend": "Mezcal Soda",
+    "price": "約3,000–9,000円",
+    "hours": "19:00–2:00（週日18:00–24:00，週三休，不收訂位）",
+    "category": "酒吧"
    }
   }
  ]
