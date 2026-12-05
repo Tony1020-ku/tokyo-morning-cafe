@@ -1,6 +1,7 @@
 # 依 cafes.geojson 產生真實街道地圖預覽圖 preview.png（OpenStreetMap 圖資），供備忘錄連結卡顯示
 import json
 from staticmap import StaticMap, CircleMarker
+from staticmap.staticmap import _lon_to_x, _lat_to_y
 from PIL import ImageDraw, ImageFont
 
 data = json.load(open("cafes.geojson", encoding="utf-8"))
@@ -20,7 +21,7 @@ try:
 except Exception:
     font = ImageFont.load_default()
 for lng, lat, no in pts:
-    x, y = m._x_to_px(m._lon_to_x(lng, m.zoom)), m._y_to_px(m._lat_to_y(lat, m.zoom))
+    x, y = m._x_to_px(_lon_to_x(lng, m.zoom)), m._y_to_px(_lat_to_y(lat, m.zoom))
     d.text((x, y), str(no), fill="white", font=font, anchor="mm")
 d.rectangle([0, 0, 1200, 64], fill=(59, 36, 23))
 try:
